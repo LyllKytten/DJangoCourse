@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="{% static "css/messanger.css" %}">
+</head>
+<body>
+    <header>
+        <h2>МакZ</h2>
+        <ul>
+            <li><a href="../home.html">Home</a></li>
+        </ul>
+    </header>
+
+    <section class="content">
+        <div class="container">
+            {% for user in users %}
+                <div class="card">
+                    <h3>{{ user.name }}, {{ user.online }}</h3>
+                    <h4>{{ user.telephone }}</h4>
+                    {% if user.online == 'online' %}
+                        <p>{{ user.last_message }}</p>
+                    {% endif %}
+                </div>
+            {% endfor %}
+        </div>
+    </section>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{% extends 'course/base.html' %}
+
+{% block title %} PROFILE {% endblock %}
+
+{% block content %}
+    <h1> Profile of {{ username }} </h1>
+    <p> Age :  {{ age }} </p>
+    <p> Location  :  {{ location }} </p>
+    <p> Email  :  {{ email }} </p>
+    <p> Bio  :  {{ bio }} </p>
+    <p> Mood : {{ mood }}</p>
+    <img src="https://sotni.ru/wp-content/uploads/2023/08/smeshnye-deti-106.webp" alt="there-is-a-photo">
+{% endblock %}

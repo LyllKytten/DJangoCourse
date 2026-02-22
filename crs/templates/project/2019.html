@@ -38,14 +38,14 @@
 <div class="site-header container">
 	<div class="space-between-content">
 		<div class="logo">
-			<a href="home.html" rel="home" title="Go to the Home page">
-				<img alt="Company logo - Worky Lite" src="../static/source/logo.png"/>
+			<a href="home.html" title="Go to the Home page">
+				<img alt="Company logo - Worky Lite" src="{% static 'source/logo.png' %}"/>
 			</a>
 		</div>
 		<nav id="nav">
 			<ul class="menu">
 				<li class="menu-item">
-					<a href="home.html" title="Go to the Home page">
+					<a aria-current="page" href="home.html" title="Go to the Home page">
 						HOME
 					</a>
 				</li>
@@ -60,7 +60,7 @@
 					</a>
 				</li>
 				<li class="menu-item">
-					<a aria-current="page" href="blog.html" title="Read our Blog articles">
+					<a href="blog.html" title="Read our Blog articles">
 						BLOG
 					</a>
 				</li>
@@ -83,13 +83,14 @@
 			</div>
 			<div class="breadcrumbs-item">
 	<span class="breadcrumbs-item-now">
-	BLOG
+	2019
 	</span>
 			</div>
 		</div>
 	</div>
-	<div class="filter-type">
+	<div class="filter-type" style="display: flex;">
 		<h1 id="category">
+			Year: 2019
 		</h1>
 	</div>
 	<div class="container-dispF-flexdirRow">
@@ -99,30 +100,32 @@
 					Fitting a Square Building
 				</a>
 				<div class="entry-meta">
-					<div class="one-meta">
-						<p>
-							By
-							<a class="button-blog" href="admin.html" title="See author profile: Admin">
-								Admin
-							</a>
-						</p>
-					</div>
-					<div class="one-meta">
-						<p>
-							In
-							<a class="button-blog" href="uncategorized.html">
-								Uncategorized
-							</a>
-						</p>
-					</div>
-					<div class="one-meta">
-						<p>
-							Posted April 9, 2019
-						</p>
+					<div class="first-entry-meta">
+						<div class="one-meta">
+							<p>
+								By
+								<a class="button-blog" href="admin.html" title="See author profile: Admin">
+									Admin
+								</a>
+							</p>
+						</div>
+						<div class="one-meta">
+							<p>
+								In
+								<a class="button-blog" href="uncategorized.html" title="sort with Category Uncategorized">
+									Uncategorized
+								</a>
+							</p>
+						</div>
+						<div class="one-meta">
+							<p>
+								Posted April 9, 2019
+							</p>
+						</div>
 					</div>
 				</div>
 				<div class="image-container">
-					<img alt="Architectural project example from our company" class="blog-img" src="../static/source/about.jpg"/>
+					<img alt="Architectural project example from our company" class="blog-img" src="{% static 'source/about.jpg' %}"/>
 				</div>
 				<div class="blog-text">
 					<p>
@@ -135,7 +138,7 @@
 					</p>
 				</div>
 				<a class="comment-btn" href="fritting-a-square-building.html#left-comment" title="View full project: Fritting a Square Building">
-					<img alt="comment" src="../static/source/chat.png"/>
+					<img alt="comment" src="{% static 'source/chat.png' %}"/>
 					<span>
 		0
 	</span>
@@ -147,30 +150,32 @@
 					MODERN EXTENSION TO BRICK HOUSE
 				</a>
 				<div class="entry-meta">
-					<div class="one-meta">
-						<p>
-							By
-							<a class="button-blog" href="admin.html" title="See author profile: Admin">
-								Admin
-							</a>
-						</p>
-					</div>
-					<div class="one-meta">
-						<p>
-							In
-							<a class="button-blog" href="uncategorized.html">
-								Uncategorized
-							</a>
-						</p>
-					</div>
-					<div class="one-meta">
-						<p>
-							Posted April 9, 2019
-						</p>
+					<div class="first-entry-meta">
+						<div class="one-meta">
+							<p>
+								By
+								<a class="button-blog" href="admin.html" title="See author profile: Admin">
+									Admin
+								</a>
+							</p>
+						</div>
+						<div class="one-meta">
+							<p>
+								In
+								<a class="button-blog" href="uncategorized.html">
+									Uncategorized
+								</a>
+							</p>
+						</div>
+						<div class="one-meta">
+							<p>
+								Posted April 9, 2019
+							</p>
+						</div>
 					</div>
 				</div>
 				<div class="image-container">
-					<img alt="Website illustration" class="blog-img" src="../static/source/gallery-3.jpg"/>
+					<img alt="Website illustration" class="blog-img" src="{% static 'source/gallery-3.jpg' %}"/>
 				</div>
 				<div class="blog-text">
 					<p>
@@ -183,7 +188,7 @@
 					</p>
 				</div>
 				<a class="comment-btn" href="modern-extension-to-brick-house.html#left-comment" title="View full project: Modern Extension to Brick House">
-					<img alt="comment" src="../static/source/chat.png"/>
+					<img alt="comment" src="{% static 'source/chat.png' %}"/>
 					<span>
 		0
 	</span>
@@ -195,30 +200,32 @@
 					Groundbreaking Women in Construction
 				</a>
 				<div class="entry-meta">
-					<div class="one-meta">
-						<p>
-							By
-							<a class="button-blog" href="admin.html" title="See author profile: Admin">
-								Admin
-							</a>
-						</p>
-					</div>
-					<div class="one-meta">
-						<p>
-							In
-							<a class="button-blog" href="uncategorized.html">
-								Uncategorized
-							</a>
-						</p>
-					</div>
-					<div class="one-meta">
-						<p>
-							Posted April 9, 2019
-						</p>
+					<div class="first-entry-meta">
+						<div class="one-meta">
+							<p>
+								By
+								<a class="button-blog" href="admin.html" title="See author profile: Admin">
+									Admin
+								</a>
+							</p>
+						</div>
+						<div class="one-meta">
+							<p>
+								In
+								<a class="button-blog" href="uncategorized.html">
+									Uncategorized
+								</a>
+							</p>
+						</div>
+						<div class="one-meta">
+							<p>
+								Posted April 9, 2019
+							</p>
+						</div>
 					</div>
 				</div>
 				<div class="image-container">
-					<img alt="Website illustration" class="blog-img" src="../static/source/gallery-4.jpg"/>
+					<img alt="Website illustration" class="blog-img" src="{% static 'source/gallery-4.jpg' %}"/>
 				</div>
 				<div class="blog-text">
 					<p>
@@ -230,7 +237,7 @@
 					</p>
 				</div>
 				<a class="comment-btn" href="groundbreaking-women-in-construction.html#left-comment" title="Read article: Groundbreaking Women in Construction">
-					<img alt="comment" src="../static/source/chat.png"/>
+					<img alt="comment" src="{% static 'source/chat.png' %}"/>
 					<span>
 		0
 	</span>
@@ -242,30 +249,32 @@
 					Tips on Buying a Fixer Upper
 				</a>
 				<div class="entry-meta">
-					<div class="one-meta">
-						<p>
-							By
-							<a class="button-blog" href="admin.html" title="See author profile: Admin">
-								Admin
-							</a>
-						</p>
-					</div>
-					<div class="one-meta">
-						<p>
-							In
-							<a class="button-blog" href="uncategorized.html">
-								Uncategorized
-							</a>
-						</p>
-					</div>
-					<div class="one-meta">
-						<p>
-							Posted April 9, 2019
-						</p>
+					<div class="first-entry-meta">
+						<div class="one-meta">
+							<p>
+								By
+								<a class="button-blog" href="admin.html" title="See author profile: Admin">
+									Admin
+								</a>
+							</p>
+						</div>
+						<div class="one-meta">
+							<p>
+								In
+								<a class="button-blog" href="uncategorized.html" title="Sort By Category Uncategorized">
+									Uncategorized
+								</a>
+							</p>
+						</div>
+						<div class="one-meta">
+							<p>
+								Posted April 9, 2019
+							</p>
+						</div>
 					</div>
 				</div>
 				<div class="image-container">
-					<img alt="Website illustration" class="blog-img" src="../static/source/gallery-1.jpg"/>
+					<img alt="Website illustration" class="blog-img" src="{% static 'source/gallery-1.jpg' %}"/>
 				</div>
 				<div class="blog-text">
 					<p>
@@ -276,7 +285,7 @@
 					</p>
 				</div>
 				<a class="comment-btn" href="tips-on-buying-a-fixer-upper.html#left-comment" title="Read article: Tips on Buying a Fixer Upper">
-					<img alt="comment" src="../static/source/chat.png"/>
+					<img alt="comment" src="{% static 'source/chat.png' %}"/>
 					<span>
 		0
 	</span>
@@ -323,7 +332,7 @@
 				<h1>
 					CATEGORIES
 				</h1>
-				<a class="button-blog" href="uncategorized.html">
+				<a class="button-blog" href="uncategorized.html" title="sort with 'uncategorized'">
 					Uncategorized
 				</a>
 			</div>
@@ -332,16 +341,16 @@
 				<h1>
 					META
 				</h1>
-				<a class="a-archives" href="">
+				<a class="a-archives" href="" title="login to">
 					Log in
 				</a>
-				<a class="a-archives" href="">
+				<a class="a-archives" href="" title="Entries RSS">
 					Entries RSS
 				</a>
-				<a class="a-archives" href="">
+				<a class="a-archives" href="" title="Check Comments RSS">
 					Comments RSS
 				</a>
-				<a class="a-archives" href="https://WordPress.org">
+				<a class="a-archives" href="https://WordPress.org" title="">
 					WordPress.org
 				</a>
 			</div>
@@ -350,5 +359,5 @@
 </section>
 </body>
 </html>
-<script src="../static/js/actions.js">
+<script src="../../static/js/actions.js">
 </script>

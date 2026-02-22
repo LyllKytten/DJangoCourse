@@ -19,4 +19,10 @@ urlpatterns = [
     path('index.html', index2, name='index2'),
     path('test/<str:username>/<int:age>', test, name='test'),
     path('sum3/<int:num1>/<int:num2>/<int:num3>', sumThree, name='sum3'),
+    path('profile', profile, name='profile'),
+    path('check_usernmae.html', check_usernanme, name='check_usernanme'),
+    path('check_usernanme/<str:username>', user_andv, name='check_usernanme'),
+    path('friends.html', friends, name='friends'),
+    path('store.html', product, name='products'),
+    path('messanger.html', messanger, name='messanger'),
 ]

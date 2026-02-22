@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}{% endblock %}</title>
+</head>
+<body>
+    <div><a href="{% url 'index' %}"> INDEX </a></div>
+    <div><a href="{% url 'profile' %}"> PROFILE </a></div>
+    {% block content %}
+    {% endblock %}
+</body>
+</html>
